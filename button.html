@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Meditation Class</title>
+    <style>
+        #freeClassForm {
+            max-width:400px;
+            background: aquamarine;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        #freeClassForm input, #freeClassForm button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        #freeClassForm h2 {
+            color:#333;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="openForm()">Book a Free Class</button>
+    <div id="freeClassForm" style="display: none;">
+        <h2 id="formHeading">OUR FREE MEDITATION CLASS</h2>
+        <form action="thankyou.html">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="time">Preferred Timing:</label><br>
+            <input type="text" id="time" name="time" placeholder="Eg: Morning / Evening"><br><br>
+
+            <label for="experience">Meditation Experience (Optional):</label><br>
+            <input type="text" id="experience" name="experience" placeholder="Eg: Beginner, Intermediate"><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script>
+    function openForm() {
+        document.getElementById('freeClassForm').style.display = 'block';
+        document.getElementById('formHeading').innerText = 'OUR FREE MEDITATION CLASS';
+    }
+    </script>
+</body>
+</html>
